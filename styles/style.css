@@ -4,6 +4,10 @@
 }
 
 /* Todo: Universal Styles */
+.main-two {
+  max-width: 1200px;
+  margin: auto;
+}
 .cmnBtn {
   background-color: rgba(29, 78, 216, 1);
   color: white;
@@ -65,3 +69,106 @@ nav {
 }
 
 /* !Banner section End */
+
+/* Main Section Start */
+main {
+  margin-top: 50px;
+}
+
+.meet-h1 {
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  justify-content: center;
+  padding: 50px 25%;
+}
+
+.cards img {
+  width: 350px;
+  height: 150px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.card-container {
+  box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+  border-radius: 10px;
+  order: 1px solid grey;
+}
+.card-container p,
+h3 {
+  padding: 0 0 10px 10px;
+}
+.card-container p {
+  color: rgba(37, 99, 235, 1);
+}
+.card-container .pTo {
+  color: gray;
+}
+
+/* !card Section  End */
+
+/* Secure Section Start */
+
+.secure-txt {
+  text-align: center;
+  margin-top: 20px;
+}
+.secure-txt h1 {
+  font-size: 6vh;
+}
+.secure-txt p {
+  font-size: 2vh;
+  margin-top: 10px;
+  color: gray;
+  margin-bottom: 40px;
+}
+
+.secureCrd-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-between;
+  padding: 30px 20%;
+  gap: 15px;
+}
+.secur-card {
+  padding: 25px;
+  box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+  border-radius: 10px;
+  order: 1px solid grey;
+}
+.secure-second {
+  background-color: rgba(13, 27, 42, 1);
+}
+.secure-second .p1 {
+  color: rgba(147, 197, 253, 1);
+}
+.secure-second p {
+  color: rgba(255, 255, 255, 0.5);
+}
+.standard-card {
+  margin-bottom: 20px;
+}
+.listst {
+  margin-top: 15px;
+}
+.listst .secUl {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: blue;
+}
+.listst .secBtn {
+  background-color: rgba(37, 99, 235, 1);
+  color: white;
+}
+.get-btn {
+  width: 100%;
+  margin-top: 15px;
+  background-color: white;
+  color: rgba(37, 99, 235, 1);
+  border: 1px solid rgba(37, 99, 235, 1);
+  padding: 2% 1%;
+  border-radius: 10px;
+}

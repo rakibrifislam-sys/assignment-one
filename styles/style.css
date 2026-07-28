@@ -7,6 +7,9 @@
 .cmnBtn {
   background-color: rgba(29, 78, 216, 1);
   color: white;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 10px;
 }
 
 /* !Universal Styles End */
@@ -17,7 +20,7 @@ nav {
   grid-template-columns: repeat(3, 1fr);
   justify-content: space-between;
   align-items: center;
-  padding: 50px 8%;
+  padding: 50px 7%;
   gap: 30%;
 }
 .navD2 ul {
@@ -29,3 +32,36 @@ nav {
   text-decoration: none;
   color: rgba(87, 87, 87, 1);
 }
+/* !nav bar end */
+
+/* Banner section start */
+.Banner-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../assets/banner.jpg");
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-content {
+  color: white;
+  text-align: center;
+  padding-top: 50px;
+}
+.banner-content div h1 {
+  font-size: 45px;
+}
+.banner-content div p {
+  max-width: 400px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.banner-btn {
+  text-align: center;
+}
+
+/* !Banner section End */

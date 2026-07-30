@@ -131,11 +131,11 @@ h3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   justify-content: space-between;
-  padding: 30px 20%;
+  padding: 40px 15%;
   gap: 15px;
 }
 .secur-card {
-  padding: 25px;
+  padding: 20px;
   box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
   border-radius: 10px;
   order: 1px solid grey;
@@ -171,4 +171,26 @@ h3 {
   border: 1px solid rgba(37, 99, 235, 1);
   padding: 2% 1%;
   border-radius: 10px;
+}
+
+.third-btn {
+  border: 1px solid rgba(13, 27, 42, 1);
+}
+
+/* Footer Start */
+.footerSec {
+  background-color: rgba(13, 27, 42, 1);
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 8%;
+}
+.leftFoot p {
+  margin-bottom: 15px;
+}
+footer p {
+  color: rgba(255, 255, 255, 0.4);
+}
+.footerrigh {
+  display: flex;
+  gap: 15px;
 }
